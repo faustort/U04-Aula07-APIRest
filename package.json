@@ -1,0 +1,24 @@
+{
+  "name": "api-rest-node-express",
+  "version": "1.0.0",
+  "description": "API RESTful básica com Node.js e Express para fins educacionais",
+  "main": "app.js",
+  "scripts": {
+    "start": "nodemon app.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "api",
+    "rest",
+    "educacional"
+  ],
+  "author": "Aula de Desenvolvimento Web Avançado - Universidade Positivo",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
